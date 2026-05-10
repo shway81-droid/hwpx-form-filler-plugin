@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 작업 결과물 (배포 대상 아님)
+*.hwpx.bak
+*.hwp.bak
+/work/
+/tmp/
+result.hwpx
+new_section.xml
+form_section.xml
+unpacked/
+
+# 환경 파일
+.env
+.env.local

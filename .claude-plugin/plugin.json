@@ -1,0 +1,11 @@
+{
+  "name": "hwpx-form-filler",
+  "version": "0.1.0",
+  "description": "작년 HWPX 공문을 서식으로 삼아 올해 초안을 자동 생성하는 스킬 묶음 (한글 문서 양식 채우기 + HWPX 분석/편집 도구)",
+  "author": {
+    "name": "shway81-droid"
+  },
+  "homepage": "https://github.com/shway81-droid/hwpx-form-filler-plugin",
+  "repository": "https://github.com/shway81-droid/hwpx-form-filler-plugin",
+  "license": "MIT"
+}
